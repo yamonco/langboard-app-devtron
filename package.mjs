@@ -12,4 +12,4 @@ const config = configuration({ PUBLIC_URL: process.env.PUBLIC_URL || 'https://pa
 const manifest = declaration(config, profile);
 // Host-served packages need no tenant-specific external data origin.
 if (!process.env.PUBLIC_URL && manifest.trust) manifest.trust.data_origins = [];
-console.log(await packagePanelTemplate({ declaration: manifest, output: positionals[0], pythonSdk: 'vendor/langboard_sdk-0.2.37-py3-none-any.whl' }));
+console.log(await packagePanelTemplate({ declaration: manifest, output: positionals[0], pythonSdk: 'vendor/langboard_sdk-0.2.40-py3-none-any.whl' }));
